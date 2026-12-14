@@ -49,10 +49,10 @@ Final-year MSc student in Data and Intelligence for Smart Systems at Université
 Master's thesis for my engineering degree at ESI Algiers, carried out at Ruhr University Bochum. A masked PPO policy decides where inference services run on a Kubernetes cluster of Jetson boards, which model variant each one uses, and when to migrate. I trained it in a simulator calibrated on the boards and evaluated it on the physical cluster. The code is private to the lab, so the repo covers the design and results.
 
 **[Where does forgetting live?](https://github.com/miaa-T/MLTA)**
-Team project, in progress. We fine-tune Qwen2.5-1.5B on medical QA with LoRA, measure how much general ability it loses, and test replay, model merging and RAG as fixes. We also look at which layers change the most.
+Team project of three. We fine-tune Qwen2.5-1.5B on medical QA with LoRA, measure how much general ability it loses, and test replay, model merging and RAG as fixes. We also look at which layers change the most.
 
 **[NYC taxi demand with Spark](https://github.com/miaa-T/nyc-taxi-volume)**
-Batch analysis of 119 million yellow-taxi trips (2022–2024) with PySpark and Spark SQL, then a streaming extension that replays pickups through Kafka into Spark Structured Streaming. Packaged with Docker.
+In progress. Batch analysis of 119 million yellow-taxi trips (2022–2024) with PySpark and Spark SQL, then a streaming extension that replays pickups through Kafka into Spark Structured Streaming. Packaged with Docker.
 
 **[Federated learning over gRPC](https://github.com/miaa-T/Minimal-Federated-Learning-Framework-Using-gRPC)**
 Team project in which I wrote most of the code. Two hospitals train one model without sharing patient data: the coordinator, an event journal and the participants are separate gRPC services in Python and Node.js, with FedAvg aggregation. The journal lets a crashed coordinator pick up the same job where it stopped.
