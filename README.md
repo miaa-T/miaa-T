@@ -2,7 +2,7 @@
 
 Final-year MSc student in Data and Intelligence for Smart Systems at Université Claude Bernard Lyon 1, with an engineering degree in computer science from ESI Algiers. I'm most interested in LLMs, retrieval, and agents that take decisions, and in the systems work needed to run them on real hardware.
 
-**Looking for an AI/ML internship starting 15 March 2027.** [Portfolio](https://miaa-t.github.io) · [LinkedIn](https://www.linkedin.com/in/mahdia-toubal/)
+**Looking for an AI/ML internship starting early March 2027.** [Portfolio](https://miaa-t.github.io) · [LinkedIn](https://www.linkedin.com/in/mahdia-toubal/)
 
 ## Experience and education
 
