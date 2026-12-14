@@ -11,7 +11,7 @@ Final-year MSc student in Data and Intelligence for Smart Systems at Université
     <td align="center" width="33%">
       <img src="assets/rub.png" width="150" alt="Ruhr University Bochum"><br>
       <b>Ruhr University Bochum</b><br>
-      <sub>AI research, RL thesis on edge hardware<br>2025–2026</sub>
+      <sub>Master's thesis research (ESI degree),<br>RL on edge hardware<br>2025–2026</sub>
     </td>
     <td align="center" width="33%">
       <img src="assets/turalabs.png" width="150" alt="TuraLabs with Qamia"><br>
@@ -46,7 +46,7 @@ Final-year MSc student in Data and Intelligence for Smart Systems at Université
 ## Selected work
 
 **[RL-based service orchestration on edge hardware](https://github.com/miaa-T/rl-edge-orchestration)**
-Engineering thesis, carried out at Ruhr University Bochum. A masked PPO policy decides where inference services run on a Kubernetes cluster of Jetson boards, which model variant each one uses, and when to migrate. I trained it in a simulator calibrated on the boards and evaluated it on the physical cluster. The code is private to the lab, so the repo covers the design and results.
+Master's thesis for my engineering degree at ESI Algiers, carried out at Ruhr University Bochum. A masked PPO policy decides where inference services run on a Kubernetes cluster of Jetson boards, which model variant each one uses, and when to migrate. I trained it in a simulator calibrated on the boards and evaluated it on the physical cluster. The code is private to the lab, so the repo covers the design and results.
 
 **[Where does forgetting live?](https://github.com/miaa-T/MLTA)**
 Team project, in progress. We fine-tune Qwen2.5-1.5B on medical QA with LoRA, measure how much general ability it loses, and test replay, model merging and RAG as fixes. We also look at which layers change the most.
