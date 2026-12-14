@@ -2,7 +2,46 @@
 
 Final-year MSc student in Data and Intelligence for Smart Systems at Université Claude Bernard Lyon 1, with an engineering degree in computer science from ESI Algiers. I'm most interested in LLMs, retrieval, and agents that take decisions, and in the systems work needed to run them on real hardware.
 
-I'm looking for an AI/ML internship starting 15 March 2027.
+**Looking for an AI/ML internship starting 15 March 2027.** [Portfolio](https://miaa-t.github.io) · [LinkedIn](https://www.linkedin.com/in/mahdia-toubal/)
+
+## Experience and education
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/rub.png" width="150" alt="Ruhr University Bochum"><br>
+      <b>Ruhr University Bochum</b><br>
+      <sub>AI research, RL thesis on edge hardware<br>2025–2026</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/turalabs.png" width="150" alt="TuraLabs with Qamia"><br>
+      <b>TuraLabs with Qamia</b><br>
+      <sub>Freelance AI developer, multi-agent LLM platform<br>June–September 2025</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/nyuad.png" width="150" alt="NYU Abu Dhabi"><br>
+      <b>NYU Abu Dhabi</b><br>
+      <sub>Deep learning research intern<br>July–October 2024</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/lyon1.png" width="150" alt="Université Claude Bernard Lyon 1"><br>
+      <b>Université Lyon 1</b><br>
+      <sub>MSc, Data and Intelligence for Smart Systems<br>2026–2027</sub>
+    </td>
+    <td align="center">
+      <img src="assets/esi.png" width="150" alt="ESI Algiers"><br>
+      <b>ESI Algiers</b><br>
+      <sub>Engineering degree in computer science<br>2020–2026</sub>
+    </td>
+    <td align="center">
+      <img src="assets/ballstate.png" width="150" alt="Ball State University"><br>
+      <b>Ball State University</b><br>
+      <sub>Global UGRAD exchange, AI and databases<br>Spring 2024</sub>
+    </td>
+  </tr>
+</table>
 
 ## Selected work
 
@@ -20,8 +59,6 @@ Two apps built on the Claude API. In the first, several personas debate a resear
 
 ## Tools
 
-Python, PyTorch, Hugging Face Transformers and PEFT, Stable-Baselines3, LangChain and LangGraph, FAISS, PySpark, Kafka, FastAPI, Docker, Kubernetes, Prometheus, TypeScript and React.
+<img src="assets/tools.svg" alt="Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV, LangChain, Claude API, pandas, NumPy, Spark, Kafka, PostgreSQL, MongoDB, Jupyter, R, Docker, Kubernetes, Prometheus, NVIDIA Jetson, AWS, FastAPI, Linux, Git">
 
-## Contact
-
-[Portfolio](https://miaa-t.github.io) · [LinkedIn](https://www.linkedin.com/in/mahdia-toubal/)
+Also: Stable-Baselines3, PEFT/LoRA, LangGraph, FAISS, Spark Structured Streaming, TypeScript and React.
