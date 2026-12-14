@@ -11,7 +11,7 @@ Final-year MSc student in Data and Intelligence for Smart Systems at Université
     <td align="center" width="33%">
       <img src="assets/rub.png" width="150" alt="Ruhr University Bochum"><br>
       <b>Ruhr University Bochum</b><br>
-      <sub>Master's thesis research (ESI degree),<br>RL on edge hardware<br>2025–2026</sub>
+      <sub>Master's thesis research (ESI degree),<br>RL on edge hardware<br>March–August 2026</sub>
     </td>
     <td align="center" width="33%">
       <img src="assets/turalabs.png" width="150" alt="TuraLabs with Qamia"><br>
